@@ -1,0 +1,3 @@
+Implement FP32 y = A*x for the assigned static CSR matrix and arbitrary FP32 input vectors on A100. Submit a complete candidate.cuh conforming to the supplied candidate API. Optimizing resident solve time is the primary objective. Setup may inspect and reorder matrix data; fast paths must check their actual preconditions and support a generic fallback. Do not assume the input vector or matrix values are fixed by the file label. Return exactly the requested JSON object.
+
+Matrix Market `pattern` inputs get reproducible synthetic FP32 weights for timing and primary correctness checks. Use the actual CSR values when applying a value-dependent fast path.

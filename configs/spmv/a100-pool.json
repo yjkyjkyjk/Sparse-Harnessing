@@ -1,0 +1,21 @@
+{
+  "device": "auto",
+  "devices": {
+    "0": "GPU-58b58e29-351d-d70c-a648-ddac3b6ab43f",
+    "1": "GPU-9b32cd80-8f02-6f64-ad38-3a343f06c673",
+    "2": "GPU-a8c8fed5-a608-0ee9-df28-07eafd2d9709",
+    "3": "GPU-0958114d-1c90-2158-34d4-e4153a898714",
+    "4": "GPU-b215c2fa-ec38-1902-5554-7c21cfb179ac",
+    "5": "GPU-b756dfba-1c76-1be5-8828-79daae6e960b",
+    "6": "GPU-d0eb0041-7624-ec32-aefa-d07a200d360d",
+    "7": "GPU-8bf2d62c-1d9e-381e-0605-4d6270d29b44"
+  },
+  "concurrency": 1,
+  "poll_seconds": 5,
+  "timeout_seconds": 86400,
+  "max_utilization_percent": 5,
+  "max_memory_used_mib": 1024,
+  "selection_scope": "one complete candidate or initial-CSR matrix evaluation and profiling",
+  "authorization": "User authorized unlimited same-source full-job retests after foreign GPU interference. Preserve invalid attempts and separate costs; no extra model calls.",
+  "interference_retries": null
+}

@@ -1,0 +1,8 @@
+{
+  "name": "qiwu-sparse-harnessing-runtime",
+  "private": true,
+  "description": "Pinned OpenCode CLI for the Python execution adapter",
+  "devDependencies": {
+    "opencode-ai": "1.19.5"
+  }
+}

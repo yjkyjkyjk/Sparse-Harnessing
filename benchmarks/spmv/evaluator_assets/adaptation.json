@@ -1,0 +1,99 @@
+{
+  "protocol": {
+    "dataset": "suitesparse_all",
+    "precision": "fp32",
+    "platform": "A100-SXM4-80GB",
+    "cuda": "12.2",
+    "model": "deepseek-v4.1-flash",
+    "base_url": "https://opencode.ai/inference/go/openai/v1",
+    "transport": "direct_chat_completions_no_tools",
+    "reasoning_effort": "max",
+    "max_output_tokens": 65536,
+    "attempts": 5,
+    "condition": "advised",
+    "shared_first_candidate": true,
+    "profile_policy": "refresh_when_best_source_changes",
+    "baseline_policy": "archived_cusparse_best",
+    "scoring_policy": "generated_candidates_only_with_seed_fallback_reported_separately",
+    "warmup": 5,
+    "iterations": 20,
+    "timing_repetitions": 6,
+    "validation_safety_factor": 4.0
+  },
+  "original_manifest_sha256": "13fbf3658299a540da26cee9c343f2e741bcf2a896db46460b7f3a617eafd63e",
+  "original_verified_files": 836,
+  "changes": [
+    {
+      "path": "sources/original/src/matrix_market.hpp",
+      "original_sha256": "e187897ff39920e4d882a4b9748c32da9246e1463990cfadf8f30f01aa842e46",
+      "adapted_sha256": "faf97d67885251843be09af946cc5e077913a2dcaba6a566611e7e018cb0edec",
+      "substitutions": [
+        {
+          "old": "std::vector<double> values;",
+          "new": "std::vector<float> values;"
+        }
+      ]
+    },
+    {
+      "path": "sources/original/experiments/round4/harness/candidate.cuh",
+      "original_sha256": "338931bb68805532ea811d245e645358af0eab42262d11b06c0529f812a719e7",
+      "adapted_sha256": "48a224fb73ad31921cf207b358fe9f5ff2c96bdab56fdc1ac1d2d6ee43b543cc",
+      "substitutions": [
+        {
+          "old": "round4_api::Buffer<double> values;",
+          "new": "round4_api::Buffer<float> values;"
+        },
+        {
+          "old": "const double* values, const double* x, double* y)",
+          "new": "const float* values, const float* x, float* y)"
+        },
+        {
+          "old": "double sum = 0;",
+          "new": "float sum = 0;"
+        },
+        {
+          "old": "__fma_rn(values[j], x[columns[j]], sum)",
+          "new": "__fmaf_rn(values[j], x[columns[j]], sum)"
+        },
+        {
+          "old": "const Plan& p, const double* x, double* y, cudaStream_t stream)",
+          "new": "const Plan& p, const float* x, float* y, cudaStream_t stream)"
+        }
+      ]
+    },
+    {
+      "path": "sources/original/experiments/round4/harness/qiwu_wrapper.cu",
+      "original_sha256": "d8c0204d90b02f8fc5e7108c2fb60a31b6b69beb774f4d59e7313d41da1215d0",
+      "adapted_sha256": "81b4d9bc2bfa999c57626322530de044d4546f0c1b67d76e3ae42f6593ed3b35",
+      "substitutions": [
+        {
+          "old": "#if !defined(QIWU_SPMV_FP64)",
+          "new": "#if defined(QIWU_SPMV_FP64)"
+        },
+        {
+          "old": "#error \"The historical candidate contract requires FP64.\"",
+          "new": "#error \"The adapted candidate contract requires FP32.\""
+        },
+        {
+          "old": "input->data_type != QiwuSpmvDataType::fp64",
+          "new": "input->data_type != QiwuSpmvDataType::fp32"
+        },
+        {
+          "old": "Invalid FP64 CSR for historical candidate ABI",
+          "new": "Invalid FP32 CSR for adapted candidate ABI"
+        }
+      ]
+    }
+  ],
+  "files": {
+    "harness/benchmark.cu": "3de80f9f2627ec4911605a45d2ed40a48aedb7e8a4661095f35da17320aee355",
+    "harness/include/qiwu/gpu_runtime.h": "5af0dd724e11e4822639dac09f2fe914b3e33ae20f5228f8c5a5c24db625eba7",
+    "harness/include/qiwu/spmv_plugin.cuh": "bf9f3faf38a725a14a1fc718636c8c23027ba3f42b8889b08f8c726d847f719c",
+    "harness/varying_x_probe.cu": "cf27c1a31918f1ae427da7cf0ff37e104832812ec73cc58bb0df0f9f2cb7f9b0",
+    "sources/original/experiments/round4/harness/candidate.cuh": "48a224fb73ad31921cf207b358fe9f5ff2c96bdab56fdc1ac1d2d6ee43b543cc",
+    "sources/original/experiments/round4/harness/candidate_api.cuh": "1989e87f2d8130cffd036c7ffae19a60a7d41af2c62320679df4d67bfbf7037d",
+    "sources/original/experiments/round4/harness/qiwu_wrapper.cu": "81b4d9bc2bfa999c57626322530de044d4546f0c1b67d76e3ae42f6593ed3b35",
+    "sources/original/src/matrix_market.hpp": "faf97d67885251843be09af946cc5e077913a2dcaba6a566611e7e018cb0edec"
+  },
+  "scope": "FP32 source adaptation only; no GPU or model validation"
+}

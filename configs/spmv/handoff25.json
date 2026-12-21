@@ -1,0 +1,9 @@
+{
+  "task_id": "a100-fp32-handoff25",
+  "operator_id": "spmv.csr.fp32",
+  "target": "A100-SXM4-80GB",
+  "description": "benchmarks/spmv/prompts/tasks/spmv-fp32.md",
+  "matrix_manifest": "benchmarks/spmv/suites/handoff25.json",
+  "baseline_snapshot": "benchmarks/spmv/baselines/kernelperf-a100-fp32-expanded-cusparse-best-handoff25.json",
+  "evaluation_profile": "configs/spmv/a100-fp32-v2.json"
+}

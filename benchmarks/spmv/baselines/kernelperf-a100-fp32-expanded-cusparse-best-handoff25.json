@@ -1,0 +1,269 @@
+{
+  "schema": "kernelperf-best-v1",
+  "source_repository": "QiWu-NCIC/QiWu-KernelPerf",
+  "source_revision": "b2c61a4e5ef6f9559070ad38ea0302806fdfbbc5",
+  "source_file": "databank/public/data/results/spmv/A100-SXM4-80GB/suitesparse_all/cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32.csv",
+  "source_sha256": "ddf39dba923cf931d1ff386ef23b9096988363c45810f61330f5a6ea04c39110",
+  "method_id": "cusparse-best",
+  "operator_id": "spmv.csr.fp32",
+  "dtype": "fp32",
+  "backend_id": "A100-SXM4-80GB",
+  "dataset_id": "suitesparse_all",
+  "cuda": "13.4.1",
+  "symmetry": "expanded",
+  "pattern_weights": "unit",
+  "timing": "solve_ms",
+  "selected_from": "bsr-b16-column,bsr-b16-row,bsr-b4-column,bsr-b4-row,bsr-b8-column,bsr-b8-row,coo-alg1,coo-alg2,coo-default,csc-alg1,csc-alg2,csc-default,csr-alg1,csr-alg2,csr-default,sell-c1-alg1,sell-c1-default,sell-c128-alg1,sell-c128-default,sell-c16-alg1,sell-c16-default,sell-c2-alg1,sell-c2-default,sell-c256-alg1,sell-c256-default,sell-c32-alg1,sell-c32-default,sell-c4-alg1,sell-c4-default,sell-c512-alg1,sell-c512-default,sell-c64-alg1,sell-c64-default,sell-c8-alg1,sell-c8-default,sell-nrows-alg1,sell-nrows-default",
+  "rows": [
+    {
+      "matrix_id": "Watson/chem_master1",
+      "rows": "40401",
+      "cols": "40401",
+      "nnz": "201201",
+      "solve_ms": "0.00419839993119",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "71026144-0c55-5dd8-9e0a-d8f04e0071cc"
+    },
+    {
+      "matrix_id": "GHS_psdef/copter1",
+      "rows": "17222",
+      "cols": "17222",
+      "nnz": "211064",
+      "solve_ms": "0.00573440007865",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "7a0047aa-6072-59e5-b11b-fa465db85873"
+    },
+    {
+      "matrix_id": "Meszaros/kl02",
+      "rows": "71",
+      "cols": "36699",
+      "nnz": "212536",
+      "solve_ms": "0.00849919989705",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "c022278b-0f9c-5ebd-9e9f-7171fd851674"
+    },
+    {
+      "matrix_id": "Hollinger/jan99jac100",
+      "rows": "34454",
+      "cols": "34454",
+      "nnz": "215862",
+      "solve_ms": "0.00824320018291",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "5f422a19-9174-5e4c-912e-6fe00800c573"
+    },
+    {
+      "matrix_id": "Rajat/rajat26",
+      "rows": "51032",
+      "cols": "51032",
+      "nnz": "249302",
+      "solve_ms": "0.0090255998075",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "7a0047aa-6072-59e5-b11b-fa465db85873"
+    },
+    {
+      "matrix_id": "JGD_BIBD/bibd_81_3",
+      "rows": "3240",
+      "cols": "85320",
+      "nnz": "255960",
+      "solve_ms": "0.0101599998772",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "c022278b-0f9c-5ebd-9e9f-7171fd851674"
+    },
+    {
+      "matrix_id": "LPnetlib/lp_osa_14",
+      "rows": "2337",
+      "cols": "54797",
+      "nnz": "317097",
+      "solve_ms": "0.00870399996638",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "71026144-0c55-5dd8-9e0a-d8f04e0071cc"
+    },
+    {
+      "matrix_id": "SNAP/email-EuAll",
+      "rows": "265214",
+      "cols": "265214",
+      "nnz": "420045",
+      "solve_ms": "0.0135680004954",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "37a14082-9561-5f79-b6e8-e679e1fd8c8a"
+    },
+    {
+      "matrix_id": "Clark/tomographic1",
+      "rows": "73159",
+      "cols": "59498",
+      "nnz": "647495",
+      "solve_ms": "0.0101488001645",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "5f422a19-9174-5e4c-912e-6fe00800c573"
+    },
+    {
+      "matrix_id": "VanVelzen/Zd_Jac6_db",
+      "rows": "22835",
+      "cols": "22835",
+      "nnz": "663643",
+      "solve_ms": "0.0123392000794",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "f5b9f2bf-dc68-5f03-a7ea-e20e02e17fdb"
+    },
+    {
+      "matrix_id": "TKK/cyl6",
+      "rows": "13681",
+      "cols": "13681",
+      "nnz": "714241",
+      "solve_ms": "0.010035199672",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "37a14082-9561-5f79-b6e8-e679e1fd8c8a"
+    },
+    {
+      "matrix_id": "Meszaros/nw14",
+      "rows": "73",
+      "cols": "123409",
+      "nnz": "904910",
+      "solve_ms": "0.0122368000448",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "c022278b-0f9c-5ebd-9e9f-7171fd851674"
+    },
+    {
+      "matrix_id": "Boeing/crystk02",
+      "rows": "13965",
+      "cols": "13965",
+      "nnz": "968583",
+      "solve_ms": "0.00877119973302",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "7a0047aa-6072-59e5-b11b-fa465db85873"
+    },
+    {
+      "matrix_id": "Buss/connectus",
+      "rows": "512",
+      "cols": "394792",
+      "nnz": "1127525",
+      "solve_ms": "0.0149504005909",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "7a0047aa-6072-59e5-b11b-fa465db85873"
+    },
+    {
+      "matrix_id": "DIMACS10/caidaRouterLevel",
+      "rows": "192244",
+      "cols": "192244",
+      "nnz": "1218132",
+      "solve_ms": "0.0247951999307",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "5f422a19-9174-5e4c-912e-6fe00800c573"
+    },
+    {
+      "matrix_id": "Mittelmann/neos",
+      "rows": "479119",
+      "cols": "515905",
+      "nnz": "1526794",
+      "solve_ms": "0.0174592003226",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "d1f5a3d8-523d-5a8f-aa83-95313c72d21c"
+    },
+    {
+      "matrix_id": "Um/2cubes_sphere",
+      "rows": "101492",
+      "cols": "101492",
+      "nnz": "1647264",
+      "solve_ms": "0.0111184000969",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "7a0047aa-6072-59e5-b11b-fa465db85873"
+    },
+    {
+      "matrix_id": "GHS_indef/exdata_1",
+      "rows": "6001",
+      "cols": "6001",
+      "nnz": "2269501",
+      "solve_ms": "0.0183295994997",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "ef23b2de-e862-5fe2-b714-dd3988949f92"
+    },
+    {
+      "matrix_id": "Rothberg/3dtube",
+      "rows": "45330",
+      "cols": "45330",
+      "nnz": "3213618",
+      "solve_ms": "0.0257023990154",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "ef23b2de-e862-5fe2-b714-dd3988949f92"
+    },
+    {
+      "matrix_id": "JGD_Forest/TF19",
+      "rows": "241029",
+      "cols": "317955",
+      "nnz": "4370721",
+      "solve_ms": "0.0393168002367",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "37a14082-9561-5f79-b6e8-e679e1fd8c8a"
+    },
+    {
+      "matrix_id": "Brogan/specular",
+      "rows": "477976",
+      "cols": "1600",
+      "nnz": "7647616",
+      "solve_ms": "0.0388096004725",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "f770ebcc-718f-5983-8fe2-8d9b9c739605"
+    },
+    {
+      "matrix_id": "JGD_BIBD/bibd_20_10",
+      "rows": "190",
+      "cols": "184756",
+      "nnz": "8314020",
+      "solve_ms": "0.0523055970669",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "5f422a19-9174-5e4c-912e-6fe00800c573"
+    },
+    {
+      "matrix_id": "DIMACS10/hugebubbles-00000",
+      "rows": "18318143",
+      "cols": "18318143",
+      "nnz": "54940162",
+      "solve_ms": "0.568166399002",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "5f422a19-9174-5e4c-912e-6fe00800c573"
+    },
+    {
+      "matrix_id": "DIMACS10/road_usa",
+      "rows": "23947347",
+      "cols": "23947347",
+      "nnz": "57708624",
+      "solve_ms": "0.60206079483",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "ef23b2de-e862-5fe2-b714-dd3988949f92"
+    },
+    {
+      "matrix_id": "Janna/Geo_1438",
+      "rows": "1437960",
+      "cols": "1437960",
+      "nnz": "63156690",
+      "solve_ms": "0.345139193535",
+      "status": "pass",
+      "submission_id": "cusparse-best-A100-SXM4-80GB-suitesparse_all-fp32",
+      "job_id": "37a14082-9561-5f79-b6e8-e679e1fd8c8a"
+    }
+  ]
+}

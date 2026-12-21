@@ -1,0 +1,18 @@
+{
+  "short_row_p95_max": 8,
+  "long_tail_ratio": 8,
+  "local_column_span_percent": 2,
+  "small_dictionary_max": 256,
+  "layout": {
+    "max_padding": 0.32,
+    "max_ell_remainder": 0.15,
+    "min_dia_top8_coverage": 0.6
+  },
+  "mapping": {
+    "min_short_work": 0.85,
+    "min_long_work": 0.55,
+    "min_identical_pair_fraction": 0.4,
+    "min_relative_index_coverage": 0.6,
+    "min_panel_x_reuse": 2.0
+  }
+}

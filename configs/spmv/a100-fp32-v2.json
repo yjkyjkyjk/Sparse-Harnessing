@@ -1,0 +1,13 @@
+{
+  "id": "a100-fp32-v2",
+  "cuda": "12.2",
+  "arch": "sm_80",
+  "warmup": 5,
+  "iterations": 20,
+  "timing_repetitions": 6,
+  "validation_safety_factor": 4.0,
+  "sanitizer": ["memcheck", "synccheck"],
+  "original_input_vectors": 3,
+  "weighted_input_vectors": 6,
+  "pattern_weights": "splitmix64-uniform-v1"
+}
